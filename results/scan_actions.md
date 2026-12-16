@@ -1,6 +1,6 @@
-# Scan des actions — 2026-12-15
+# Scan des actions — 2026-12-16
 
-0 entrée(s) validée(s), 2 trade(s) papier, 0 bloquée(s) par les résultats.
+0 entrée(s) validée(s), 0 trade(s) papier, 0 bloquée(s) par les résultats.
 
 ## Entrées validées
 
@@ -8,8 +8,7 @@ Aucune entrée validée aujourd'hui.
 
 ## Trades papier
 
-- DB1.DE : setup B, score 5/10, entrée 311,60, stop 301,99
-- LOGN.SW : setup B, score 5/10, entrée 82,14, stop 79,67
+Aucun.
 
 ## Bloquées par les résultats
 
@@ -17,33 +16,33 @@ Aucun.
 
 ## À surveiller
 
-- BRK-B : setup B, niveau 563,82 USD, à 0,00 ATR
-- LLY : setup B, niveau 1 360,32 USD, à 0,00 ATR
-- ABBV : setup B, niveau 286,41 USD, à 0,00 ATR
-- KO : setup B, niveau 93,33 USD, à 0,00 ATR
-- AMGN : setup B, niveau 469,63 USD, à 0,00 ATR
-- ABT : setup B, niveau 103,46 USD, à 0,00 ATR
-- TMO : setup B, niveau 679,18 USD, à 0,00 ATR
-- PFE : setup B, niveau 27,62 USD, à 0,00 ATR
-- DHR : setup B, niveau 222,80 USD, à 0,00 ATR
-- ACN : setup B, niveau 231,29 USD, à 0,00 ATR
-- VRTX : setup B, niveau 522,34 USD, à 0,00 ATR
-- MCK : setup B, niveau 1 051,76 USD, à 0,00 ATR
-- SO : setup B, niveau 92,81 USD, à 0,00 ATR
-- DUK : setup B, niveau 126,62 USD, à 0,00 ATR
-- MAR : setup B, niveau 412,51 USD, à 0,00 ATR
-- SHW : setup B, niveau 342,69 USD, à 0,00 ATR
-- ICE : setup B, niveau 177,31 USD, à 0,00 ATR
-- SPG : setup B, niveau 227,83 USD, à 0,00 ATR
-- CL : setup B, niveau 96,04 USD, à 0,00 ATR
-- RSG : setup B, niveau 245,95 USD, à 0,00 ATR
-- CAH : setup B, niveau 265,90 USD, à 0,00 ATR
-- GRMN : setup B, niveau 276,89 USD, à 0,00 ATR
-- ARES : setup B, niveau 124,79 USD, à 0,00 ATR
-- CCI : setup B, niveau 85,47 USD, à 0,00 ATR
-- WEC : setup B, niveau 115,18 USD, à 0,00 ATR
+- LLY : setup B, niveau 1 360,02 USD, à 0,00 ATR
+- ABBV : setup B, niveau 283,07 USD, à 0,00 ATR
+- PG : setup B, niveau 172,24 USD, à 0,00 ATR
+- GE : setup B, niveau 329,39 USD, à 0,00 ATR
+- KO : setup B, niveau 93,31 USD, à 0,00 ATR
+- VZ : setup B, niveau 48,17 USD, à 0,00 ATR
+- AMGN : setup B, niveau 469,66 USD, à 0,00 ATR
+- ABT : setup B, niveau 103,84 USD, à 0,00 ATR
+- DHR : setup B, niveau 222,74 USD, à 0,00 ATR
+- ACN : setup B, niveau 231,24 USD, à 0,00 ATR
+- SPGI : setup B, niveau 442,80 USD, à 0,00 ATR
+- VRTX : setup B, niveau 522,16 USD, à 0,00 ATR
+- MCK : setup B, niveau 1 051,42 USD, à 0,00 ATR
+- MO : setup B, niveau 73,97 USD, à 0,00 ATR
+- SO : setup B, niveau 92,19 USD, à 0,00 ATR
+- MMM : setup B, niveau 179,34 USD, à 0,00 ATR
+- MRSH : setup B, niveau 205,27 USD, à 0,00 ATR
+- ECL : setup B, niveau 296,17 USD, à 0,00 ATR
+- CTAS : setup B, niveau 217,00 USD, à 0,00 ATR
+- ABNB : setup B, niveau 182,21 USD, à 0,00 ATR
+- NSC : setup B, niveau 313,97 USD, à 0,00 ATR
+- TGT : setup B, niveau 158,81 USD, à 0,00 ATR
+- CAH : setup B, niveau 265,85 USD, à 0,00 ATR
+- BDX : setup B, niveau 206,17 USD, à 0,00 ATR
+- EW : setup B, niveau 104,57 USD, à 0,00 ATR
 
-Couverture : 673/673 actions avec données, 2 setups, 676 fiches fondamentales en cache.
+Couverture : 673/673 actions avec données, 0 setups, 676 fiches fondamentales en cache.
 
 *Pivots, zones et structure calculés avec les swings journaliers et hebdomadaires ; notation mensuelle = MACD mensuel + SMA10 ; pas d'order blocks, FVG, BOS/CHoCH ni notation TradingView.*
 
