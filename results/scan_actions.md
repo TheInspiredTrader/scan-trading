@@ -1,14 +1,17 @@
-# Scan des actions — 2026-12-18
+# Scan des actions — 2026-12-21
 
-0 entrée(s) validée(s), 0 trade(s) papier, 0 bloquée(s) par les résultats.
+1 entrée(s) validée(s), 2 trade(s) papier, 0 bloquée(s) par les résultats.
 
 ## Entrées validées
 
-Aucune entrée validée aujourd'hui.
+| Action | Setup | Score | Entrée | Stop | T1 | T2 | R:R T1 | Quantité | À vérifier |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CAH | B | 8/10 | 268,20 USD | 260,06 | 285,08 | 286,29 | 2,07 | 29 | — |
 
 ## Trades papier
 
-Aucun.
+- KO : setup B, score 6/10, entrée 93,38, stop 91,67
+- ABT : setup B, score 6/10, entrée 104,93, stop 101,04
 
 ## Bloquées par les résultats
 
@@ -16,33 +19,33 @@ Aucun.
 
 ## À surveiller
 
-- ABBV : setup B, niveau 283,23 USD, à 0,00 ATR
-- PG : setup B, niveau 172,32 USD, à 0,00 ATR
-- KO : setup B, niveau 93,30 USD, à 0,00 ATR
-- ABT : setup B, niveau 103,82 USD, à 0,00 ATR
-- LOW : setup B, niveau 213,97 USD, à 0,00 ATR
-- WELL : setup B, niveau 252,19 USD, à 0,00 ATR
-- MRSH : setup B, niveau 205,25 USD, à 0,00 ATR
-- ECL : setup B, niveau 296,37 USD, à 0,00 ATR
-- ABNB : setup B, niveau 182,10 USD, à 0,00 ATR
-- COR : setup B, niveau 346,52 USD, à 0,00 ATR
-- CAH : setup B, niveau 265,82 USD, à 0,00 ATR
-- BDX : setup B, niveau 206,18 USD, à 0,00 ATR
-- YUM : setup B, niveau 164,11 USD, à 0,00 ATR
-- DAL : setup B, niveau 79,53 USD, à 0,00 ATR
-- CTSH : setup B, niveau 57,38 USD, à 0,00 ATR
-- OMC : setup B, niveau 85,75 USD, à 0,00 ATR
-- LUV : setup B, niveau 41,32 USD, à 0,00 ATR
-- AWK : setup B, niveau 151,71 USD, à 0,00 ATR
-- CHD : setup B, niveau 109,78 USD, à 0,00 ATR
-- BRO : setup B, niveau 72,19 USD, à 0,00 ATR
-- GPN : setup B, niveau 84,77 USD, à 0,00 ATR
-- TSN : setup B, niveau 62,55 USD, à 0,00 ATR
-- INCY : setup B, niveau 117,01 USD, à 0,00 ATR
-- VRSN : setup B, niveau 324,42 USD, à 0,00 ATR
-- ZBH : setup B, niveau 104,65 USD, à 0,00 ATR
+- ABBV : setup B, niveau 283,17 USD, à 0,00 ATR
+- VRTX : setup B, niveau 521,84 USD, à 0,00 ATR
+- TSN : setup B, niveau 62,54 USD, à 0,00 ATR
+- ZBH : setup B, niveau 104,62 USD, à 0,00 ATR
+- NDSN : setup B, niveau 320,44 USD, à 0,00 ATR
+- CLX : setup B, niveau 110,04 USD, à 0,00 ATR
+- HAS : setup B, niveau 109,42 USD, à 0,00 ATR
+- NESN.SW : setup B, niveau 84,42 CHF, à 0,00 ATR
+- ULVR.L : setup B, niveau 4 972,12 GBp, à 0,00 ATR
+- SAN.PA : setup B, niveau 97,32 EUR, à 0,00 ATR
+- GIVN.SW : setup B, niveau 4 187,41 CHF, à 0,00 ATR
+- SCMN.SW : setup A, niveau 703,00 CHF, à 0,00 ATR
+- KRZ.IR : setup B, niveau 108,23 EUR, à 0,00 ATR
+- AKZA.AS : setup B, niveau 65,76 EUR, à 0,00 ATR
+- G1A.DE : setup B, niveau 69,78 EUR, à 0,00 ATR
+- PSON.L : setup B, niveau 1 275,48 GBp, à 0,00 ATR
+- KGF.L : setup B, niveau 358,92 GBp, à 0,00 ATR
+- SIGN.SW : setup B, niveau 15,40 CHF, à 0,00 ATR
+- VALMT.HE : setup B, niveau 27,88 EUR, à 0,00 ATR
+- META : setup A, niveau 712,68 USD, à 0,01 ATR
+- INCY : setup B, niveau 116,93 USD, à 0,01 ATR
+- ASML.AS : setup A, niveau 1 324,00 EUR, à 0,03 ATR
+- WKL.AS : setup B, niveau 93,50 EUR, à 0,05 ATR
+- DAL : setup B, niveau 79,52 USD, à 0,06 ATR
+- CHTR : setup A, niveau 184,39 USD, à 0,06 ATR
 
-Couverture : 673/673 actions avec données, 0 setups, 676 fiches fondamentales en cache.
+Couverture : 673/673 actions avec données, 3 setups, 676 fiches fondamentales en cache.
 
 *Pivots, zones et structure calculés avec les swings journaliers et hebdomadaires ; notation mensuelle = MACD mensuel + SMA10 ; pas d'order blocks, FVG, BOS/CHoCH ni notation TradingView.*
 
