@@ -1,4 +1,4 @@
-# Scan des actions — 2026-12-22
+# Scan des actions — 2026-12-23
 
 0 entrée(s) validée(s), 0 trade(s) papier, 0 bloquée(s) par les résultats.
 
@@ -36,11 +36,11 @@ Aucun.
 - BBY : setup B, niveau 91,76 USD, à 0,00 ATR
 - SJM : setup B, niveau 123,80 USD, à 0,00 ATR
 - LW : setup B, niveau 50,03 USD, à 0,00 ATR
-- NESN.SW : setup B, niveau 84,42 CHF, à 0,00 ATR
-- ULVR.L : setup B, niveau 4 970,85 GBp, à 0,00 ATR
-- DB1.DE : setup A, niveau 313,80 EUR, à 0,00 ATR
-- GIVN.SW : setup B, niveau 4 186,24 CHF, à 0,00 ATR
-- KRZ.IR : setup B, niveau 108,24 EUR, à 0,00 ATR
+- SVT.L : setup B, niveau 3 196,78 GBp, à 0,00 ATR
+- ABT : setup A, niveau 105,58 USD, à 0,01 ATR
+- PAYC : setup B, niveau 238,54 USD, à 0,01 ATR
+- PG : setup B, niveau 172,32 USD, à 0,03 ATR
+- DD : setup B, niveau 149,51 USD, à 0,03 ATR
 
 Couverture : 673/673 actions avec données, 0 setups, 676 fiches fondamentales en cache.
 
