@@ -1,6 +1,6 @@
-# Scan des actions — 2026-12-24
+# Scan des actions — 2026-12-25
 
-0 entrée(s) validée(s), 1 trade(s) papier, 0 bloquée(s) par les résultats.
+0 entrée(s) validée(s), 0 trade(s) papier, 0 bloquée(s) par les résultats.
 
 ## Entrées validées
 
@@ -8,7 +8,7 @@ Aucune entrée validée aujourd'hui.
 
 ## Trades papier
 
-- KRZ.IR : setup A, score 6/10, entrée 110,90, stop 105,58
+Aucun.
 
 ## Bloquées par les résultats
 
@@ -16,33 +16,33 @@ Aucun.
 
 ## À surveiller
 
-- AMGN : setup B, niveau 469,43 USD, à 0,00 ATR
-- VRTX : setup B, niveau 520,10 USD, à 0,00 ATR
-- TGT : setup B, niveau 159,53 USD, à 0,00 ATR
-- BDX : setup A, niveau 210,63 USD, à 0,00 ATR
-- EW : setup B, niveau 105,11 USD, à 0,00 ATR
-- EL : setup B, niveau 104,62 USD, à 0,00 ATR
-- ULTA : setup B, niveau 606,21 USD, à 0,00 ATR
-- AWK : setup B, niveau 152,08 USD, à 0,00 ATR
-- MAS : setup B, niveau 76,90 USD, à 0,00 ATR
-- LW : setup B, niveau 49,98 USD, à 0,00 ATR
-- SVT.L : setup B, niveau 3 196,62 GBp, à 0,00 ATR
-- FAST : setup B, niveau 51,11 USD, à 0,01 ATR
+- BRK-B : setup A, niveau 587,87 USD, à 0,00 ATR
+- HCA : setup A, niveau 515,51 USD, à 0,00 ATR
+- TGT : setup B, niveau 159,48 USD, à 0,00 ATR
+- EW : setup B, niveau 105,88 USD, à 0,00 ATR
+- EL : setup B, niveau 104,53 USD, à 0,00 ATR
+- STZ : setup B, niveau 133,52 USD, à 0,00 ATR
+- BBY : setup B, niveau 92,90 USD, à 0,00 ATR
+- LW : setup B, niveau 49,95 USD, à 0,00 ATR
+- CAP.PA : setup A, niveau 129,75 EUR, à 0,00 ATR
+- LYV : setup A, niveau 197,56 USD, à 0,01 ATR
+- DXCM : setup A, niveau 81,64 USD, à 0,01 ATR
 - HEN3.DE : setup B, niveau 85,91 EUR, à 0,01 ATR
-- VZ : setup A, niveau 50,88 USD, à 0,02 ATR
-- NUE : setup A, niveau 274,30 USD, à 0,03 ATR
-- GEHC : setup A, niveau 79,11 USD, à 0,03 ATR
+- TRGP : setup A, niveau 316,71 USD, à 0,02 ATR
+- DVN : setup A, niveau 43,61 USD, à 0,02 ATR
+- AWK : setup B, niveau 152,04 USD, à 0,02 ATR
+- VRTX : setup B, niveau 521,01 USD, à 0,03 ATR
+- GDDY : setup A, niveau 105,27 USD, à 0,03 ATR
 - SAMPO.HE : setup A, niveau 10,52 EUR, à 0,04 ATR
-- CLX : setup B, niveau 103,09 USD, à 0,05 ATR
-- BBY : setup B, niveau 91,62 USD, à 0,05 ATR
+- EDEN.PA : setup A, niveau 25,53 EUR, à 0,04 ATR
+- FR.PA : setup A, niveau 11,90 EUR, à 0,04 ATR
+- GD : setup A, niveau 381,62 USD, à 0,05 ATR
+- MLM : setup A, niveau 566,71 USD, à 0,05 ATR
 - CAST.ST : setup A, niveau 141,90 SEK, à 0,05 ATR
 - SDZ.SW : setup A, niveau 84,78 CHF, à 0,07 ATR
-- VRSK : setup A, niveau 212,97 USD, à 0,08 ATR
-- V : setup A, niveau 441,49 USD, à 0,09 ATR
-- TSCO : setup B, niveau 34,76 USD, à 0,09 ATR
-- AMZN : setup A, niveau 274,00 USD, à 0,10 ATR
+- PWR : setup A, niveau 670,05 USD, à 0,08 ATR
 
-Couverture : 673/673 actions avec données, 1 setups, 676 fiches fondamentales en cache.
+Couverture : 673/673 actions avec données, 0 setups, 676 fiches fondamentales en cache.
 
 *Pivots, zones et structure calculés avec les swings journaliers et hebdomadaires ; notation mensuelle = MACD mensuel + SMA10 ; pas d'order blocks, FVG, BOS/CHoCH ni notation TradingView.*
 
