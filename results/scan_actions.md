@@ -1,4 +1,4 @@
-# Scan des actions — 2026-12-29
+# Scan des actions — 2026-12-30
 
 0 entrée(s) validée(s), 0 trade(s) papier, 0 bloquée(s) par les résultats.
 
@@ -16,33 +16,33 @@ Aucun.
 
 ## À surveiller
 
-- ABNB : setup B, niveau 180,50 USD, à 0,00 ATR
-- EW : setup B, niveau 105,84 USD, à 0,00 ATR
-- AWK : setup B, niveau 152,09 USD, à 0,00 ATR
-- STE : setup B, niveau 247,74 USD, à 0,00 ATR
-- CHD : setup B, niveau 108,53 USD, à 0,00 ATR
-- MAS : setup B, niveau 77,09 USD, à 0,00 ATR
-- NCLH : setup B, niveau 17,77 USD, à 0,00 ATR
-- LOW : setup A, niveau 219,85 USD, à 0,02 ATR
-- MLM : setup A, niveau 566,71 USD, à 0,02 ATR
-- PWR : setup A, niveau 670,05 USD, à 0,04 ATR
-- ACN : setup A, niveau 227,90 USD, à 0,05 ATR
-- GJF.OL : setup A, niveau 295,80 NOK, à 0,05 ATR
-- FR.PA : setup A, niveau 11,90 EUR, à 0,05 ATR
-- NXPI : setup B, niveau 263,74 USD, à 0,07 ATR
-- CTSH : setup A, niveau 61,21 USD, à 0,07 ATR
-- VRSN : setup A, niveau 343,88 USD, à 0,07 ATR
-- BNP.PA : setup A, niveau 96,59 EUR, à 0,07 ATR
-- ORK.OL : setup A, niveau 111,40 NOK, à 0,07 ATR
-- BEN : setup A, niveau 31,52 USD, à 0,08 ATR
-- EDEN.PA : setup A, niveau 25,61 EUR, à 0,08 ATR
-- CRDA.L : setup A, niveau 4 100,00 GBp, à 0,09 ATR
-- VRTX : setup B, niveau 520,01 USD, à 0,10 ATR
-- PSX : setup A, niveau 254,68 USD, à 0,10 ATR
-- SBAC : setup A, niveau 193,42 USD, à 0,12 ATR
-- HCA : setup A, niveau 515,51 USD, à 0,13 ATR
+- MSFT : setup B, niveau 460,85 USD, à 0,00 ATR
+- IBM : setup B, niveau 282,51 USD, à 0,00 ATR
+- APP : setup B, niveau 499,58 USD, à 0,00 ATR
+- VRTX : setup B, niveau 519,67 USD, à 0,00 ATR
+- ABNB : setup B, niveau 181,54 USD, à 0,00 ATR
+- EW : setup B, niveau 105,79 USD, à 0,00 ATR
+- WAT : setup B, niveau 484,20 USD, à 0,00 ATR
+- MTD : setup B, niveau 1 678,73 USD, à 0,00 ATR
+- AWK : setup B, niveau 152,07 USD, à 0,00 ATR
+- CHD : setup B, niveau 108,50 USD, à 0,00 ATR
+- VTRS : setup B, niveau 18,84 USD, à 0,00 ATR
+- NDSN : setup B, niveau 325,75 USD, à 0,00 ATR
+- MAS : setup B, niveau 77,05 USD, à 0,00 ATR
+- CLX : setup B, niveau 104,68 USD, à 0,00 ATR
+- BF-B : setup B, niveau 27,26 USD, à 0,00 ATR
+- RVTY : setup B, niveau 157,89 USD, à 0,00 ATR
+- MTCH : setup B, niveau 42,57 USD, à 0,00 ATR
+- LW : setup B, niveau 50,17 USD, à 0,00 ATR
+- LGEN.L : setup A, niveau 306,80 GBp, à 0,00 ATR
+- SVT.L : setup B, niveau 3 189,03 GBp, à 0,00 ATR
+- MKS.L : setup B, niveau 418,13 GBp, à 0,00 ATR
+- KBX.DE : setup A, niveau 100,50 EUR, à 0,00 ATR
+- KGF.L : setup B, niveau 351,68 GBp, à 0,00 ATR
+- PGR : setup A, niveau 232,36 USD, à 0,01 ATR
+- VWS.CO : setup A, niveau 173,45 DKK, à 0,01 ATR
 
-Couverture : 673/673 actions avec données, 1 setups, 676 fiches fondamentales en cache.
+Couverture : 673/673 actions avec données, 0 setups, 676 fiches fondamentales en cache.
 
 *Pivots, zones et structure calculés avec les swings journaliers et hebdomadaires ; notation mensuelle = MACD mensuel + SMA10 ; pas d'order blocks, FVG, BOS/CHoCH ni notation TradingView.*
 
