@@ -6871,14 +6871,14 @@
   }
  },
  "VICI": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 1101085584,
    "totalDebt": 17825748992,
    "totalCash": 270320992,
    "ebitda": 3218202112,
    "freeCashflow": 375747136,
-   "trailingPE": 11.107476,
+   "trailingPE": 11.004672,
    "targetMeanPrice": 29.28125,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -6894,15 +6894,15 @@
   }
  },
  "FICO": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 21380929,
    "totalDebt": 5290003968,
    "totalCash": 217599008,
    "ebitda": 1309704960,
    "freeCashflow": 843796608,
-   "trailingPE": 16.8662,
-   "targetMeanPrice": 784.069,
+   "trailingPE": 16.31319,
+   "targetMeanPrice": 779.3321,
    "sector": "Technology",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -6917,14 +6917,14 @@
   }
  },
  "XYZ": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 544546000,
    "totalDebt": 7535432192,
    "totalCash": 8244548096,
    "ebitda": 1575452032,
    "freeCashflow": 837104256,
-   "trailingPE": 97.210526,
+   "trailingPE": 95.38158,
    "targetMeanPrice": 101.22556,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -6940,14 +6940,14 @@
   }
  },
  "TPR": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 196516496,
    "totalDebt": 4254000128,
    "totalCash": 782000000,
    "ebitda": 2103500032,
    "freeCashflow": 1368075008,
-   "trailingPE": 15.77892,
+   "trailingPE": 17.01928,
    "targetMeanPrice": 164.0,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -6963,14 +6963,14 @@
   }
  },
  "DOV": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 133007687,
    "totalDebt": 3264590080,
    "totalCash": 1693175040,
    "ebitda": 1959284992,
    "freeCashflow": 863526400,
-   "trailingPE": 22.798134,
+   "trailingPE": 22.623106,
    "targetMeanPrice": 233.4,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -6986,14 +6986,14 @@
   }
  },
  "XYL": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 229334592,
    "totalDebt": 3025999872,
    "totalCash": 708000000,
    "ebitda": 1964999936,
    "freeCashflow": 1210375040,
-   "trailingPE": 21.585365,
+   "trailingPE": 21.325941,
    "targetMeanPrice": 125.0,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -7009,14 +7009,14 @@
   }
  },
  "RJF": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 191128182,
    "totalDebt": 6114999808,
    "totalCash": 15201999872,
    "ebitda": null,
    "freeCashflow": null,
-   "trailingPE": 12.90764,
+   "trailingPE": 12.697733,
    "targetMeanPrice": 180.07143,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -7032,14 +7032,14 @@
   }
  },
  "CTSH": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 447030425,
    "totalDebt": 2132000000,
    "totalCash": 1552000000,
    "ebitda": 4107000064,
    "freeCashflow": 2079250048,
-   "trailingPE": 10.89781,
+   "trailingPE": 11.135036,
    "targetMeanPrice": 69.97037,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -7055,14 +7055,14 @@
   }
  },
  "TDY": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 46036417,
    "totalDebt": 2027800064,
    "totalCash": 562400000,
    "ebitda": 1656899968,
    "freeCashflow": 953875008,
-   "trailingPE": 30.674908,
+   "trailingPE": 30.3837,
    "targetMeanPrice": 770.61536,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -7078,14 +7078,14 @@
   }
  },
  "AEE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 276937491,
    "totalDebt": 22513000448,
    "totalCash": 40000000,
    "ebitda": 4001999872,
    "freeCashflow": -2546125056,
-   "trailingPE": 18.886957,
+   "trailingPE": 18.780869,
    "targetMeanPrice": 119.98333,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -7101,15 +7101,15 @@
   }
  },
  "ULTA": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 41986162,
    "totalDebt": 2961416960,
    "totalCash": 238775008,
    "ebitda": 1976659968,
    "freeCashflow": 972890624,
-   "trailingPE": 22.339285,
-   "targetMeanPrice": 696.8,
+   "trailingPE": 21.514576,
+   "targetMeanPrice": 699.6,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -7124,14 +7124,14 @@
   }
  },
  "CBOE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 104330235,
    "totalDebt": 1578099968,
    "totalCash": 2663099904,
    "ebitda": 2029600000,
    "freeCashflow": 848625024,
-   "trailingPE": 26.55516,
+   "trailingPE": 27.214233,
    "targetMeanPrice": 374.6,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -7147,14 +7147,14 @@
   }
  },
  "DTE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 208163081,
    "totalDebt": 28782000128,
    "totalCash": 33000000,
    "ebitda": 3592000000,
    "freeCashflow": -2702000128,
-   "trailingPE": 20.62576,
+   "trailingPE": 20.57927,
    "targetMeanPrice": 153.7,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -7170,14 +7170,14 @@
   }
  },
  "ATO": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 170210681,
    "totalDebt": 10882817024,
    "totalCash": 28187000,
    "ebitda": 2686289920,
    "freeCashflow": -2246791936,
-   "trailingPE": 19.488811,
+   "trailingPE": 19.38516,
    "targetMeanPrice": 183.18182,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -7193,14 +7193,14 @@
   }
  },
  "ROL": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 478045280,
    "totalDebt": 1125708032,
    "totalCash": 129050000,
    "ebitda": 867017984,
    "freeCashflow": 555143360,
-   "trailingPE": 35.46296,
+   "trailingPE": 35.568806,
    "targetMeanPrice": 39.23529,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -7216,14 +7216,14 @@
   }
  },
  "HAL": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 827126342,
    "totalDebt": 8198000128,
    "totalCash": 1843000064,
    "ebitda": 4139000064,
    "freeCashflow": 1632999936,
-   "trailingPE": 12.819327,
+   "trailingPE": 13.151259,
    "targetMeanPrice": 43.04,
    "sector": "Energy",
    "financialCurrency": "USD",
@@ -7239,14 +7239,14 @@
   }
  },
  "FE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 585227789,
    "totalDebt": 30051999744,
    "totalCash": 48000000,
    "ebitda": 5133000192,
    "freeCashflow": -2547124992,
-   "trailingPE": 21.841347,
+   "trailingPE": 21.913044,
    "targetMeanPrice": 51.67857,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -7262,7 +7262,7 @@
   }
  },
  "KHC": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 1183828946,
    "totalDebt": 18002999296,
@@ -7285,14 +7285,14 @@
   }
  },
  "LEN": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 207876222,
    "totalDebt": 6262194176,
    "totalCash": 1287294976,
    "ebitda": 1384592000,
    "freeCashflow": null,
-   "trailingPE": 12.08397,
+   "trailingPE": 11.570611,
    "targetMeanPrice": 63.26667,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -7308,14 +7308,14 @@
   }
  },
  "WTW": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 92216232,
    "totalDebt": 7097999872,
    "totalCash": 1978000000,
    "ebitda": 2880999936,
    "freeCashflow": 1491124992,
-   "trailingPE": 21.504913,
+   "trailingPE": 21.753685,
    "targetMeanPrice": 387.78946,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -7331,14 +7331,14 @@
   }
  },
  "JBL": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 102641755,
    "totalDebt": 4039000064,
    "totalCash": 1412999936,
    "ebitda": 2790000128,
    "freeCashflow": 1470499968,
-   "trailingPE": 24.625711,
+   "trailingPE": 23.91294,
    "targetMeanPrice": 401.22223,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -7354,14 +7354,14 @@
   }
  },
  "HPE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 1313576841,
    "totalDebt": 20561999872,
    "totalCash": 5752999936,
    "ebitda": 8631000064,
    "freeCashflow": 3741125120,
-   "trailingPE": 16.270359,
+   "trailingPE": 16.104235,
    "targetMeanPrice": 63.81095,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -7377,14 +7377,14 @@
   }
  },
  "EIX": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 384787221,
    "totalDebt": 42714001408,
    "totalCash": 171000000,
    "ebitda": 8088999936,
    "freeCashflow": -176124992,
-   "trailingPE": 6.8540998,
+   "trailingPE": 6.837234,
    "targetMeanPrice": 63.82143,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -7400,14 +7400,14 @@
   }
  },
  "PPG": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 220900000,
    "totalDebt": 7473999872,
    "totalCash": 1642000000,
    "ebitda": 2758000128,
    "freeCashflow": 1097374976,
-   "trailingPE": 16.16156,
+   "trailingPE": 16.084959,
    "targetMeanPrice": 131.31818,
    "sector": "Basic Materials",
    "financialCurrency": "USD",
@@ -7423,14 +7423,14 @@
   }
  },
  "STLD": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 142217487,
    "totalDebt": 4412827136,
    "totalCash": 928558016,
    "ebitda": 3209409024,
    "freeCashflow": 429926752,
-   "trailingPE": 16.497774,
+   "trailingPE": 16.578636,
    "targetMeanPrice": 266.81787,
    "sector": "Basic Materials",
    "financialCurrency": "USD",
@@ -7446,14 +7446,14 @@
   }
  },
  "BIIB": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 147820223,
    "totalDebt": 7801299968,
    "totalCash": 1303900032,
    "ebitda": 3302099968,
    "freeCashflow": 808124992,
-   "trailingPE": 130.14287,
+   "trailingPE": 131.76624,
    "targetMeanPrice": 299.32062,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -7469,14 +7469,14 @@
   }
  },
  "DXCM": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 372950922,
    "totalDebt": 1392899968,
    "totalCash": 1817900032,
    "ebitda": 1498800000,
    "freeCashflow": 811900032,
-   "trailingPE": 31.716536,
+   "trailingPE": 32.287403,
    "targetMeanPrice": 97.11111,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -7492,14 +7492,14 @@
   }
  },
  "IQV": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 164800000,
    "totalDebt": 16314000384,
    "totalCash": 2422000128,
    "ebitda": 3118000128,
    "freeCashflow": 2115874944,
-   "trailingPE": 33.128952,
+   "trailingPE": 33.335766,
    "targetMeanPrice": 311.45,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -7515,14 +7515,14 @@
   }
  },
  "CNP": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 662879606,
    "totalDebt": 24903000064,
    "totalCash": 557000000,
    "ebitda": 4072999936,
    "freeCashflow": -4986250240,
-   "trailingPE": 23.229883,
+   "trailingPE": 22.97701,
    "targetMeanPrice": 44.28947,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -7538,14 +7538,14 @@
   }
  },
  "HUBB": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 52835035,
    "totalDebt": 5306599936,
    "totalCash": 355000000,
    "ebitda": 1603299968,
    "freeCashflow": 552825024,
-   "trailingPE": 25.984165,
+   "trailingPE": 25.823462,
    "targetMeanPrice": 521.53845,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -7561,14 +7561,14 @@
   }
  },
  "MTD": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 19890405,
    "totalDebt": 2023683968,
    "totalCash": 52237000,
    "ebitda": 1250333056,
    "freeCashflow": 678002624,
-   "trailingPE": 35.924747,
+   "trailingPE": 35.969467,
    "targetMeanPrice": 1785.3572,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -7584,14 +7584,14 @@
   }
  },
  "TSCO": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 518573690,
    "totalDebt": 6720134144,
    "totalCash": 198876000,
    "ebitda": 1905319040,
    "freeCashflow": 126797000,
-   "trailingPE": 19.010754,
+   "trailingPE": 19.435484,
    "targetMeanPrice": 37.39286,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -7607,15 +7607,15 @@
   }
  },
  "CFG": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 419195029,
    "totalDebt": 17831999488,
    "totalCash": 13557999616,
    "ebitda": null,
    "freeCashflow": null,
-   "trailingPE": 11.219068,
-   "targetMeanPrice": 74.65789,
+   "trailingPE": 11.111112,
+   "targetMeanPrice": 74.55263,
    "sector": "Financial Services",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -7630,14 +7630,14 @@
   }
  },
  "PPL": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 752747825,
    "totalDebt": 20941000704,
    "totalCash": 393000000,
    "ebitda": 3872000000,
    "freeCashflow": -1881374976,
-   "trailingPE": 19.0977,
+   "trailingPE": 18.908047,
    "targetMeanPrice": 40.44444,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -7653,14 +7653,14 @@
   }
  },
  "ES": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 376674754,
    "totalDebt": 29178906624,
    "totalCash": 525406016,
    "ebitda": 4883169792,
    "freeCashflow": -797589376,
-   "trailingPE": 18.08616,
+   "trailingPE": 18.240105,
    "targetMeanPrice": 73.2,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -7676,14 +7676,14 @@
   }
  },
  "DVN": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 1139714310,
    "totalDebt": 11201000448,
    "totalCash": 352000000,
    "ebitda": 10204000256,
    "freeCashflow": 1330875008,
-   "trailingPE": 9.80778,
+   "trailingPE": 10.075515,
    "targetMeanPrice": 58.0,
    "sector": "Energy",
    "financialCurrency": "USD",
@@ -7699,14 +7699,14 @@
   }
  },
  "ON": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 389284489,
    "totalDebt": 4707800064,
    "totalCash": 4367699968,
    "ebitda": 1941500032,
    "freeCashflow": 1614162560,
-   "trailingPE": 41.01775,
+   "trailingPE": 39.360943,
    "targetMeanPrice": 93.48,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -7722,15 +7722,15 @@
   }
  },
  "STZ": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 169198487,
    "totalDebt": 10315700224,
    "totalCash": 98500000,
    "ebitda": 3425900032,
    "freeCashflow": 1118400000,
-   "trailingPE": 12.0852785,
-   "targetMeanPrice": 156.1739,
+   "trailingPE": 11.502692,
+   "targetMeanPrice": 156.52174,
    "sector": "Consumer Defensive",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -7745,14 +7745,14 @@
   }
  },
  "NTRS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 181117806,
    "totalDebt": 16587700224,
    "totalCash": 8647400448,
    "ebitda": null,
    "freeCashflow": null,
-   "trailingPE": 12.129284,
+   "trailingPE": 12.04595,
    "targetMeanPrice": 179.07143,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -7768,14 +7768,14 @@
   }
  },
  "PHM": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 184086754,
    "totalDebt": 2414220032,
    "totalCash": 1370588032,
    "ebitda": 2608161024,
    "freeCashflow": 844184000,
-   "trailingPE": 12.07906,
+   "trailingPE": 11.807693,
    "targetMeanPrice": 135.0,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -7791,14 +7791,14 @@
   }
  },
  "WRB": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 371515776,
    "totalDebt": 3100101120,
    "totalCash": 3520625920,
    "ebitda": 2513812992,
    "freeCashflow": 2492405248,
-   "trailingPE": 15.640593,
+   "trailingPE": 15.811839,
    "targetMeanPrice": 70.88235,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -7814,15 +7814,15 @@
   }
  },
  "DLTR": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 185919516,
    "totalDebt": 7744699904,
    "totalCash": 966400000,
    "ebitda": 2496699904,
    "freeCashflow": 1155837440,
-   "trailingPE": 18.056097,
-   "targetMeanPrice": 153.85185,
+   "trailingPE": 18.86111,
+   "targetMeanPrice": 153.42308,
    "sector": "Consumer Defensive",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -7837,15 +7837,15 @@
   }
  },
  "RF": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 848847340,
    "totalDebt": 11651000320,
    "totalCash": 3366000128,
    "ebitda": null,
    "freeCashflow": null,
-   "trailingPE": 9.545098,
-   "targetMeanPrice": 30.59286,
+   "trailingPE": 9.466666,
+   "targetMeanPrice": 30.45,
    "sector": "Financial Services",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -7860,14 +7860,14 @@
   }
  },
  "EXE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 230957348,
    "totalDebt": 4670000128,
    "totalCash": 118000000,
    "ebitda": 6688999936,
    "freeCashflow": 1366749952,
-   "trailingPE": 7.2020288,
+   "trailingPE": 7.120794,
    "targetMeanPrice": 115.13333,
    "sector": "Energy",
    "financialCurrency": "USD",
@@ -7883,14 +7883,14 @@
   }
  },
  "FSLR": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 107481151,
    "totalDebt": 324974016,
    "totalCash": 1624075008,
    "ebitda": 2481668096,
    "freeCashflow": 687752768,
-   "trailingPE": 8.716599,
+   "trailingPE": 8.475418,
    "targetMeanPrice": 239.57133,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -7906,14 +7906,14 @@
   }
  },
  "OMC": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 272847468,
    "totalDebt": 11361000448,
    "totalCash": 3796400128,
    "ebitda": 4159600128,
    "freeCashflow": 4594287616,
-   "trailingPE": 90.42424,
+   "trailingPE": 92.50505,
    "targetMeanPrice": 104.27273,
    "sector": "Communication Services",
    "financialCurrency": "USD",
@@ -7929,14 +7929,14 @@
   }
  },
  "WSM": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 117067205,
    "totalDebt": 1542841984,
    "totalCash": 991633984,
    "ebitda": 1686430976,
    "freeCashflow": 1005239744,
-   "trailingPE": 17.445427,
+   "trailingPE": 17.032448,
    "targetMeanPrice": 242.33333,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -7952,15 +7952,15 @@
   }
  },
  "LUV": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 489602380,
    "totalDebt": 6871000064,
    "totalCash": 3624000000,
    "ebitda": 2684999936,
    "freeCashflow": -612875008,
-   "trailingPE": 20.980488,
-   "targetMeanPrice": 50.80417,
+   "trailingPE": 21.346342,
+   "targetMeanPrice": 50.72083,
    "sector": "Industrials",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -7975,37 +7975,37 @@
   }
  },
  "SYF": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 311404854,
    "totalDebt": 17025000448,
    "totalCash": 15900999680,
    "ebitda": null,
    "freeCashflow": null,
-   "trailingPE": 6.627349,
+   "trailingPE": 6.4801674,
    "targetMeanPrice": 84.5,
    "sector": "Financial Services",
    "financialCurrency": "USD",
    "currency": "USD",
-   "earningsTimestampStart": 1800970200,
-   "earningsTimestamp": 1792499400,
+   "earningsTimestampStart": 1801056600,
+   "earningsTimestamp": 1801056600,
    "fcf_annuels": [
     9851000000.0,
     9848000000.0,
     8593000000.0
    ],
-   "prochains_resultats": "2027-01-26"
+   "prochains_resultats": "2027-01-27"
   }
  },
  "FIS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 515470244,
    "totalDebt": 20846000128,
    "totalCash": 740000000,
    "ebitda": 3703000064,
    "freeCashflow": 2316499968,
-   "trailingPE": 3.6444445,
+   "trailingPE": 3.5496294,
    "targetMeanPrice": 33.65217,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -8021,14 +8021,14 @@
   }
  },
  "SW": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 524526976,
    "totalDebt": 14049000448,
    "totalCash": 723000000,
    "ebitda": 4502000128,
    "freeCashflow": 986000000,
-   "trailingPE": 44.569767,
+   "trailingPE": 42.733334,
    "targetMeanPrice": 53.16875,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -8044,14 +8044,14 @@
   }
  },
  "CINF": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 153510324,
    "totalDebt": 875000000,
    "totalCash": 1380000000,
    "ebitda": 3508000000,
    "freeCashflow": 2405374976,
-   "trailingPE": 10.484154,
+   "trailingPE": 10.573356,
    "targetMeanPrice": 192.83333,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -8067,14 +8067,14 @@
   }
  },
  "AWK": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 199104661,
    "totalDebt": 16426999808,
    "totalCash": 150000000,
    "ebitda": 2966000128,
    "freeCashflow": -1630749952,
-   "trailingPE": 26.164948,
+   "trailingPE": 26.306229,
    "targetMeanPrice": 142.8,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -8090,14 +8090,14 @@
   }
  },
  "VRSK": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 128286417,
    "totalDebt": 4632800256,
    "totalCash": 557600000,
    "ebitda": 1536800000,
    "freeCashflow": 936612480,
-   "trailingPE": 32.19394,
+   "trailingPE": 32.469696,
    "targetMeanPrice": 235.63556,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -8113,14 +8113,14 @@
   }
  },
  "DRI": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 113143224,
    "totalDebt": 8615100416,
    "totalCash": 199700000,
    "ebitda": 2175000064,
    "freeCashflow": 1216687488,
-   "trailingPE": 23.065403,
+   "trailingPE": 23.535545,
    "targetMeanPrice": 259.26923,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -8136,7 +8136,7 @@
   }
  },
  "AVB": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 142797963,
    "totalDebt": 9187223552,
@@ -8159,15 +8159,15 @@
   }
  },
  "EXPE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 113050852,
    "totalDebt": 5688999936,
    "totalCash": 5567000064,
    "ebitda": 3135000064,
    "freeCashflow": 2346500096,
-   "trailingPE": 13.662369,
-   "targetMeanPrice": 325.54285,
+   "trailingPE": 13.478898,
+   "targetMeanPrice": 324.4,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -8182,7 +8182,7 @@
   }
  },
  "IP": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 529602540,
    "totalDebt": 10352000000,
@@ -8205,14 +8205,14 @@
   }
  },
  "CPAY": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 63971827,
    "totalDebt": 11378806784,
    "totalCash": 3123687936,
    "ebitda": 2966083072,
    "freeCashflow": 1995098624,
-   "trailingPE": 25.611874,
+   "trailingPE": 25.602528,
    "targetMeanPrice": 515.94446,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -8228,14 +8228,14 @@
   }
  },
  "STE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 97107020,
    "totalDebt": 2049600000,
    "totalCash": 531100000,
    "ebitda": 1677900032,
    "freeCashflow": 822287488,
-   "trailingPE": 29.785969,
+   "trailingPE": 29.491083,
    "targetMeanPrice": 281.42856,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -8251,14 +8251,14 @@
   }
  },
  "KEY": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 1055979769,
    "totalDebt": 17984999424,
    "totalCash": 2807000064,
    "ebitda": null,
    "freeCashflow": null,
-   "trailingPE": 9.917582,
+   "trailingPE": 9.818682,
    "targetMeanPrice": 24.245,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -8274,14 +8274,14 @@
   }
  },
  "CHD": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 236032052,
    "totalDebt": 2373900032,
    "totalCash": 446900000,
    "ebitda": 1391100032,
    "freeCashflow": 777249984,
-   "trailingPE": 33.800613,
+   "trailingPE": 32.923313,
    "targetMeanPrice": 112.66667,
    "sector": "Consumer Defensive",
    "financialCurrency": "USD",
@@ -8297,14 +8297,14 @@
   }
  },
  "FOXA": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 347657035,
    "totalDebt": 7578999808,
    "totalCash": 4536000000,
    "ebitda": 4433999872,
    "freeCashflow": 1195124992,
-   "trailingPE": 15.485106,
+   "trailingPE": 15.782979,
    "targetMeanPrice": 81.47571,
    "sector": "Communication Services",
    "financialCurrency": "USD",
@@ -8320,7 +8320,7 @@
   }
  },
  "EQR": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 374944409,
    "totalDebt": 8565499904,
@@ -8343,7 +8343,7 @@
   }
  },
  "GIS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 534890109,
    "totalDebt": 13070600192,
@@ -8366,14 +8366,14 @@
   }
  },
  "Q": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 209043355,
    "totalDebt": 4533000192,
    "totalCash": 1124000000,
    "ebitda": 1647000064,
    "freeCashflow": 696124992,
-   "trailingPE": 41.071426,
+   "trailingPE": 40.30075,
    "targetMeanPrice": 168.1,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -8389,14 +8389,14 @@
   }
  },
  "EFX": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 117017174,
    "totalDebt": 5206700032,
    "totalCash": 192900000,
    "ebitda": 2026599936,
    "freeCashflow": 944600000,
-   "trailingPE": 27.65316,
+   "trailingPE": 27.575365,
    "targetMeanPrice": 206.25,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -8429,14 +8429,14 @@
   }
  },
  "BRO": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 331691829,
    "totalDebt": 8095000064,
    "totalCash": 1099000064,
    "ebitda": 2352999936,
    "freeCashflow": 1209750016,
-   "trailingPE": 23.19365,
+   "trailingPE": 23.174051,
    "targetMeanPrice": 76.52941,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -8452,14 +8452,14 @@
   }
  },
  "BG": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 192142343,
    "totalDebt": 18727000064,
    "totalCash": 890000000,
    "ebitda": 3471000064,
    "freeCashflow": -3016875008,
-   "trailingPE": 15.018901,
+   "trailingPE": 15.099655,
    "targetMeanPrice": 137.55556,
    "sector": "Consumer Defensive",
    "financialCurrency": "USD",
@@ -8475,14 +8475,14 @@
   }
  },
  "AMCR": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 461845690,
    "totalDebt": 15733999616,
    "totalCash": 832000000,
    "ebitda": 3480999936,
    "freeCashflow": 896625024,
-   "trailingPE": 17.600859,
+   "trailingPE": 17.476397,
    "targetMeanPrice": 49.2325,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -8498,14 +8498,14 @@
   }
  },
  "RL": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 37220433,
    "totalDebt": 3002800128,
    "totalCash": 1821799936,
    "ebitda": 1627699968,
    "freeCashflow": 1110662528,
-   "trailingPE": 21.76062,
+   "trailingPE": 21.405855,
    "targetMeanPrice": 448.52942,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -8521,14 +8521,14 @@
   }
  },
  "CMS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 313625618,
    "totalDebt": 20206999552,
    "totalCash": 451000000,
    "ebitda": 3120000000,
    "freeCashflow": -2069750016,
-   "trailingPE": 24.882978,
+   "trailingPE": 24.95,
    "targetMeanPrice": 74.96154,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -8544,15 +8544,15 @@
   }
  },
  "LH": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 81200000,
    "totalDebt": 6847799808,
    "totalCash": 261800000,
    "ebitda": 2344800000,
    "freeCashflow": 1057137472,
-   "trailingPE": 31.12377,
-   "targetMeanPrice": 401.0,
+   "trailingPE": 31.291805,
+   "targetMeanPrice": 402.88235,
    "sector": "Healthcare",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -8567,14 +8567,14 @@
   }
  },
  "FOX": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 220248764,
    "totalDebt": 7578999808,
    "totalCash": 4536000000,
    "ebitda": 4433999872,
    "freeCashflow": 1195124992,
-   "trailingPE": 13.838299,
+   "trailingPE": 14.099999,
    "targetMeanPrice": null,
    "sector": "Communication Services",
    "financialCurrency": "USD",
@@ -8590,14 +8590,14 @@
   }
  },
  "GPN": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 264635810,
    "totalDebt": 23704643584,
    "totalCash": 5570667008,
    "ebitda": 4947757056,
    "freeCashflow": 7467536384,
-   "trailingPE": 159.75,
+   "trailingPE": 155.76787,
    "targetMeanPrice": 109.5,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -8613,14 +8613,14 @@
   }
  },
  "VLTO": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 243141824,
    "totalDebt": 3124999936,
    "totalCash": 1784999936,
    "ebitda": 1348000000,
    "freeCashflow": 763374976,
-   "trailingPE": 28.935324,
+   "trailingPE": 29.166666,
    "targetMeanPrice": 126.53333,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -8636,14 +8636,14 @@
   }
  },
  "HUM": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 120103250,
    "totalDebt": 13374999552,
    "totalCash": 25109000192,
    "ebitda": 3036000000,
    "freeCashflow": 3292000000,
-   "trailingPE": 42.41561,
+   "trailingPE": 43.14439,
    "targetMeanPrice": 530.24,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -8659,14 +8659,14 @@
   }
  },
  "L": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 202225230,
    "totalDebt": 8938000384,
    "totalCash": 6502000128,
    "ebitda": 2956000000,
    "freeCashflow": 1998875008,
-   "trailingPE": 14.585062,
+   "trailingPE": 14.616874,
    "targetMeanPrice": null,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -8682,15 +8682,15 @@
   }
  },
  "CHRW": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 115989468,
    "totalDebt": 2152386048,
    "totalCash": 193132000,
    "ebitda": 1003177984,
    "freeCashflow": 379530240,
-   "trailingPE": 26.457808,
-   "targetMeanPrice": 179.6087,
+   "trailingPE": 26.10772,
+   "targetMeanPrice": 179.21739,
    "sector": "Industrials",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -8705,14 +8705,14 @@
   }
  },
  "TSN": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 275260537,
    "totalDebt": 8702999552,
    "totalCash": 824000000,
    "ebitda": 2839000064,
    "freeCashflow": 1432749952,
-   "trailingPE": 49.296875,
+   "trailingPE": 49.8125,
    "targetMeanPrice": 69.17692,
    "sector": "Consumer Defensive",
    "financialCurrency": "USD",
@@ -8728,15 +8728,15 @@
   }
  },
  "DGX": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 110019073,
    "totalDebt": 6397000192,
    "totalCash": 797000000,
    "ebitda": 2352000000,
    "freeCashflow": 872499968,
-   "trailingPE": 26.941235,
-   "targetMeanPrice": 268.3125,
+   "trailingPE": 27.253984,
+   "targetMeanPrice": 270.8125,
    "sector": "Healthcare",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -8751,14 +8751,14 @@
   }
  },
  "NI": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 479668642,
    "totalDebt": 18302599168,
    "totalCash": 57500000,
    "ebitda": 3105700096,
    "freeCashflow": -2224987392,
-   "trailingPE": 22.143589,
+   "trailingPE": 22.035898,
    "targetMeanPrice": 48.59375,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -8774,14 +8774,14 @@
   }
  },
  "LULU": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 102801615,
    "totalDebt": 2177518080,
    "totalCash": 1159872000,
    "ebitda": 2146940032,
    "freeCashflow": 1069660480,
-   "trailingPE": 8.441202,
+   "trailingPE": 8.652519,
    "targetMeanPrice": 94.99643,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -8797,14 +8797,14 @@
   }
  },
  "LDOS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 121994697,
    "totalDebt": 6563999744,
    "totalCash": 630000000,
    "ebitda": 2411000064,
    "freeCashflow": 1037500032,
-   "trailingPE": 12.461126,
+   "trailingPE": 12.703306,
    "targetMeanPrice": 154.75,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -8820,7 +8820,7 @@
   }
  },
  "DOW": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 723881907,
    "totalDebt": 18965999616,
@@ -8843,14 +8843,14 @@
   }
  },
  "JBHT": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 93218722,
    "totalDebt": 1445736960,
    "totalCash": 3750000,
    "ebitda": 1682820992,
    "freeCashflow": 841743488,
-   "trailingPE": 31.455183,
+   "trailingPE": 31.61918,
    "targetMeanPrice": 277.30435,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -8866,14 +8866,14 @@
   }
  },
  "CNC": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 495068000,
    "totalDebt": 15541999616,
    "totalCash": 23586000896,
    "ebitda": 4691999744,
    "freeCashflow": 3082749952,
-   "trailingPE": 21.969072,
+   "trailingPE": 22.068727,
    "targetMeanPrice": 76.11111,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -8889,14 +8889,14 @@
   }
  },
  "SBAC": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 104427989,
    "totalDebt": 15258372096,
    "totalCash": 417532000,
    "ebitda": 1822147968,
    "freeCashflow": 684667648,
-   "trailingPE": 20.327957,
+   "trailingPE": 19.931965,
    "targetMeanPrice": 222.0,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -8912,14 +8912,14 @@
   }
  },
  "PKG": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 89094661,
    "totalDebt": 4406900224,
    "totalCash": 684899968,
    "ebitda": 2079100032,
    "freeCashflow": 611750016,
-   "trailingPE": 28.38841,
+   "trailingPE": 28.348953,
    "targetMeanPrice": 277.7,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -8935,14 +8935,14 @@
   }
  },
  "NVR": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 2645788,
    "totalDebt": 1105132032,
    "totalCash": 1091314944,
    "ebitda": 1427618048,
    "freeCashflow": 706486656,
-   "trailingPE": 13.413494,
+   "trailingPE": 13.002737,
    "targetMeanPrice": 6229.6665,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -8958,14 +8958,14 @@
   }
  },
  "CSGP": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 402337328,
    "totalDebt": 1172000000,
    "totalCash": 500000000,
    "ebitda": 558000000,
    "freeCashflow": 442449984,
-   "trailingPE": 72.93023,
+   "trailingPE": 72.0,
    "targetMeanPrice": 35.66667,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -8981,14 +8981,14 @@
   }
  },
  "EXPD": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 129110669,
    "totalDebt": 575835008,
    "totalCash": 1092464000,
    "ebitda": 1421017984,
    "freeCashflow": 788741760,
-   "trailingPE": 25.422981,
+   "trailingPE": 25.738636,
    "targetMeanPrice": 206.5,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -9004,14 +9004,14 @@
   }
  },
  "IFF": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 250391293,
    "totalDebt": 6828000256,
    "totalCash": 272000000,
    "ebitda": 1867000064,
    "freeCashflow": -2204375040,
-   "trailingPE": 224.3143,
+   "trailingPE": 224.05714,
    "targetMeanPrice": 98.41176,
    "sector": "Basic Materials",
    "financialCurrency": "USD",
@@ -9027,14 +9027,14 @@
   }
  },
  "TROW": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 213325929,
    "totalDebt": 841800000,
    "totalCash": 3774299904,
    "ebitda": 3050899968,
    "freeCashflow": 2093425024,
-   "trailingPE": 9.511133,
+   "trailingPE": 9.372469,
    "targetMeanPrice": 100.92857,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -9050,14 +9050,14 @@
   }
  },
  "PFG": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 212376467,
    "totalDebt": 4847200256,
    "totalCash": 5618899968,
    "ebitda": 2747899904,
    "freeCashflow": 1737449984,
-   "trailingPE": 10.904232,
+   "trailingPE": 10.897551,
    "targetMeanPrice": 108.61538,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -9073,7 +9073,7 @@
   }
  },
  "BR": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 113106236,
    "totalDebt": 3636900096,
@@ -9081,7 +9081,7 @@
    "ebitda": 1792999936,
    "freeCashflow": 1347025024,
    "trailingPE": 21.815062,
-   "targetMeanPrice": 213.7,
+   "targetMeanPrice": 218.1,
    "sector": "Technology",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -9096,14 +9096,14 @@
   }
  },
  "DD": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 132532338,
    "totalDebt": 3180000000,
    "totalCash": 1652000000,
    "ebitda": 1639000064,
    "freeCashflow": 4748624896,
-   "trailingPE": 51.927834,
+   "trailingPE": 52.895473,
    "targetMeanPrice": 176.0,
    "sector": "Basic Materials",
    "financialCurrency": "USD",
@@ -9119,14 +9119,14 @@
   }
  },
  "NTAP": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 195447354,
    "totalDebt": 2532999936,
    "totalCash": 3396000000,
    "ebitda": 2240000000,
    "freeCashflow": 1301124992,
-   "trailingPE": 25.871174,
+   "trailingPE": 26.281887,
    "targetMeanPrice": 205.8,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -9142,14 +9142,14 @@
   }
  },
  "INCY": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 203832492,
    "totalDebt": 37412000,
    "totalCash": 3854572032,
    "ebitda": 2035372032,
    "freeCashflow": 1286754432,
-   "trailingPE": 57.427135,
+   "trailingPE": 56.889446,
    "targetMeanPrice": 135.16,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -9165,14 +9165,14 @@
   }
  },
  "SNA": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 51581233,
    "totalDebt": 1308400000,
    "totalCash": 1669600000,
    "ebitda": 1409100032,
    "freeCashflow": 1093250048,
-   "trailingPE": 18.029367,
+   "trailingPE": 17.93663,
    "targetMeanPrice": 399.1111,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -9188,14 +9188,14 @@
   }
  },
  "ALB": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 118009849,
    "totalDebt": 1998168064,
    "totalCash": 1845998976,
    "ebitda": 1696167936,
    "freeCashflow": 1250136064,
-   "trailingPE": 19.793764,
+   "trailingPE": 19.079136,
    "targetMeanPrice": 123.83714,
    "sector": "Basic Materials",
    "financialCurrency": "USD",
@@ -9211,14 +9211,14 @@
   }
  },
  "VRSN": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 89700000,
    "totalDebt": 1791800064,
    "totalCash": 476100000,
    "ebitda": 1205200000,
    "freeCashflow": 800412480,
-   "trailingPE": 35.848354,
+   "trailingPE": 37.269352,
    "targetMeanPrice": 347.4,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -9234,7 +9234,7 @@
   }
  },
  "MRNA": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 404620975,
    "totalDebt": 4228999936,
@@ -9257,14 +9257,14 @@
   }
  },
  "LII": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 34208431,
    "totalDebt": 2084600064,
    "totalCash": 45500000,
    "ebitda": 1176300032,
    "freeCashflow": 366750016,
-   "trailingPE": 15.9317045,
+   "trailingPE": 15.55631,
    "targetMeanPrice": 377.07693,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -9280,14 +9280,14 @@
   }
  },
  "SMCI": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 659227367,
    "totalDebt": 9178550272,
    "totalCash": 6912595968,
    "ebitda": 4551495168,
    "freeCashflow": -8191506944,
-   "trailingPE": 5.780591,
+   "trailingPE": 5.5,
    "targetMeanPrice": 43.06667,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -9303,14 +9303,14 @@
   }
  },
  "ZBH": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 189253888,
    "totalDebt": 7657299968,
    "totalCash": 426900000,
    "ebitda": 2541299968,
    "freeCashflow": 1442050048,
-   "trailingPE": 27.257069,
+   "trailingPE": 26.874035,
    "targetMeanPrice": 118.04348,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -9326,14 +9326,14 @@
   }
  },
  "EVRG": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 234496657,
    "totalDebt": 16222499840,
    "totalCash": 18700000,
    "ebitda": 3006400000,
    "freeCashflow": -1466024960,
-   "trailingPE": 18.663698,
+   "trailingPE": 18.554565,
    "targetMeanPrice": 92.67857,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -9349,14 +9349,14 @@
   }
  },
  "PTC": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 109025686,
    "totalDebt": 1796830976,
    "totalCash": 232852000,
    "ebitda": 1043283968,
    "freeCashflow": 861373760,
-   "trailingPE": 21.99664,
+   "trailingPE": 22.076147,
    "targetMeanPrice": 201.7143,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -9372,30 +9372,30 @@
   }
  },
  "MKC": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 254541615,
    "totalDebt": 5018200064,
    "totalCash": 331100000,
    "ebitda": 1504099968,
    "freeCashflow": 742000000,
-   "trailingPE": 8.591319,
+   "trailingPE": 8.439421,
    "targetMeanPrice": 54.08562,
    "sector": "Consumer Defensive",
    "financialCurrency": "USD",
    "currency": "USD",
-   "earningsTimestampStart": 1800538200,
-   "earningsTimestamp": 1790857800,
+   "earningsTimestampStart": 1801143000,
+   "earningsTimestamp": 1801143000,
    "fcf_annuels": [
     740400000.0,
     647000000.0,
     973400000.0
    ],
-   "prochains_resultats": "2027-01-21"
+   "prochains_resultats": "2027-01-28"
   }
  },
  "VTRS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 1146454729,
    "totalDebt": 13579299840,
@@ -9418,14 +9418,14 @@
   }
  },
  "FTV": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 297644456,
    "totalDebt": 3600100096,
    "totalCash": 377300000,
    "ebitda": 1313699968,
    "freeCashflow": 982924992,
-   "trailingPE": 30.65403,
+   "trailingPE": 30.421804,
    "targetMeanPrice": 67.92857,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -9441,14 +9441,14 @@
   }
  },
  "LNT": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 259361652,
    "totalDebt": 12563000320,
    "totalCash": 26000000,
    "ebitda": 1880999936,
    "freeCashflow": -1528625024,
-   "trailingPE": 19.61003,
+   "trailingPE": 19.562675,
    "targetMeanPrice": 77.23077,
    "sector": "Utilities",
    "financialCurrency": "USD",
@@ -9464,14 +9464,14 @@
   }
  },
  "LYB": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 323242496,
    "totalDebt": 13710999552,
    "totalCash": 3254000128,
    "ebitda": 4228999936,
    "freeCashflow": 1778625024,
-   "trailingPE": 11.331718,
+   "trailingPE": 11.368038,
    "targetMeanPrice": 65.44444,
    "sector": "Basic Materials",
    "financialCurrency": "USD",
@@ -9487,14 +9487,14 @@
   }
  },
  "WY": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 720344000,
    "totalDebt": 5376999936,
    "totalCash": 349000000,
    "ebitda": 734000000,
    "freeCashflow": 583124992,
-   "trailingPE": 30.492062,
+   "trailingPE": 29.809525,
    "targetMeanPrice": 26.63636,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -9510,14 +9510,14 @@
   }
  },
  "BALL": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 260291542,
    "totalDebt": 7639000064,
    "totalCash": 415000000,
    "ebitda": 2096000000,
    "freeCashflow": 263500000,
-   "trailingPE": 32.477158,
+   "trailingPE": 32.552765,
    "targetMeanPrice": 74.07692,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -9533,14 +9533,14 @@
   }
  },
  "TXT": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 169399979,
    "totalDebt": 4208999936,
    "totalCash": 1610000000,
    "ebitda": 1692000000,
    "freeCashflow": 756499968,
-   "trailingPE": 14.660143,
+   "trailingPE": 14.624101,
    "targetMeanPrice": 100.86667,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -9556,14 +9556,14 @@
   }
  },
  "WST": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 69661036,
    "totalDebt": 313900000,
    "totalCash": 464100000,
-   "ebitda": 961299968,
-   "freeCashflow": 345562496,
-   "trailingPE": 44.153847,
+   "ebitda": 970499968,
+   "freeCashflow": 351312512,
+   "trailingPE": 43.956875,
    "targetMeanPrice": 460.0,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -9579,14 +9579,14 @@
   }
  },
  "HII": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 39406060,
    "totalDebt": 2928999936,
    "totalCash": 387000000,
    "ebitda": 1240999936,
    "freeCashflow": 193375008,
-   "trailingPE": 17.086699,
+   "trailingPE": 17.400108,
    "targetMeanPrice": 359.0,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -9602,14 +9602,14 @@
   }
  },
  "HPQ": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 885813597,
    "totalDebt": 10412999680,
    "totalCash": 4392000000,
    "ebitda": 4407000064,
    "freeCashflow": 2755249920,
-   "trailingPE": 11.947762,
+   "trailingPE": 12.217557,
    "targetMeanPrice": 27.84706,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -9625,14 +9625,14 @@
   }
  },
  "PODD": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 69371043,
    "totalDebt": 1038400000,
    "totalCash": 584400000,
    "ebitda": 693299968,
    "freeCashflow": 113512496,
-   "trailingPE": 23.178106,
+   "trailingPE": 22.692812,
    "targetMeanPrice": 167.36,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -9648,14 +9648,14 @@
   }
  },
  "ESS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 64337514,
    "totalDebt": 6637626880,
    "totalCash": 98559000,
    "ebitda": 1281131008,
    "freeCashflow": 1098009600,
-   "trailingPE": 51.625237,
+   "trailingPE": 51.137295,
    "targetMeanPrice": 295.94,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -9671,14 +9671,14 @@
   }
  },
  "APTV": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 202430074,
    "totalDebt": 5695000064,
    "totalCash": 670000000,
    "ebitda": 3204999936,
    "freeCashflow": 1552000000,
-   "trailingPE": 10.421788,
+   "trailingPE": 10.240224,
    "targetMeanPrice": 55.57895,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -9694,14 +9694,14 @@
   }
  },
  "DECK": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 133479987,
    "totalDebt": 539520000,
    "totalCash": 1209721984,
    "ebitda": 1388444032,
    "freeCashflow": 815705728,
-   "trailingPE": 9.813803,
+   "trailingPE": 9.728477,
    "targetMeanPrice": 95.2,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -9734,14 +9734,14 @@
   }
  },
  "PNR": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 159654682,
    "totalDebt": 1639100032,
    "totalCash": 74000000,
    "ebitda": 971000000,
    "freeCashflow": 519024992,
-   "trailingPE": 17.923704,
+   "trailingPE": 17.683924,
    "targetMeanPrice": 75.6,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -9757,14 +9757,14 @@
   }
  },
  "COO": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 187228995,
    "totalDebt": 3068300032,
    "totalCash": 118300000,
    "ebitda": 971900032,
    "freeCashflow": 240912496,
-   "trailingPE": 18.894567,
+   "trailingPE": 18.935066,
    "targetMeanPrice": 65.73333,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -9780,14 +9780,14 @@
   }
  },
  "GPC": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 137864682,
    "totalDebt": 6824138752,
    "totalCash": 763150976,
    "ebitda": 2062473984,
    "freeCashflow": 915274112,
-   "trailingPE": 455.53848,
+   "trailingPE": 454.07693,
    "targetMeanPrice": 138.1,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -9803,14 +9803,14 @@
   }
  },
  "J": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 116000284,
    "totalDebt": 4059533056,
    "totalCash": 1257681024,
    "ebitda": 1477520000,
    "freeCashflow": 749177984,
-   "trailingPE": 43.48512,
+   "trailingPE": 42.81845,
    "targetMeanPrice": 173.4,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -9826,14 +9826,14 @@
   }
  },
  "NDSN": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 55435108,
    "totalDebt": 1889319040,
    "totalCash": 123437000,
    "ebitda": 978038016,
    "freeCashflow": 613459392,
-   "trailingPE": 30.966604,
+   "trailingPE": 30.992323,
    "targetMeanPrice": 355.875,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -9849,7 +9849,7 @@
   }
  },
  "TRMB": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 229243001,
    "totalDebt": 1533500032,
@@ -9872,14 +9872,14 @@
   }
  },
  "CDW": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 124809323,
    "totalDebt": 7866800128,
    "totalCash": 1538700032,
    "ebitda": 2099800064,
    "freeCashflow": 867612480,
-   "trailingPE": 21.647541,
+   "trailingPE": 22.124855,
    "targetMeanPrice": 187.22221,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -9895,14 +9895,14 @@
   }
  },
  "MAA": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 115993211,
    "totalDebt": 5862151168,
    "totalCash": 25693000,
    "ebitda": 1236660992,
    "freeCashflow": 928550528,
-   "trailingPE": 37.34769,
+   "trailingPE": 36.336365,
    "targetMeanPrice": 129.36,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -9918,14 +9918,14 @@
   }
  },
  "FFIV": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 56936090,
    "totalDebt": 245584992,
    "totalCash": 1590528000,
    "ebitda": 921758016,
    "freeCashflow": 605018880,
-   "trailingPE": 34.731785,
+   "trailingPE": 36.11008,
    "targetMeanPrice": 439.66666,
    "sector": "Technology",
    "financialCurrency": "USD",
@@ -9941,14 +9941,14 @@
   }
  },
  "KIM": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 664488625,
    "totalDebt": 8590026752,
    "totalCash": 556609984,
    "ebitda": 1349201024,
    "freeCashflow": 878249600,
-   "trailingPE": 23.224298,
+   "trailingPE": 23.186914,
    "targetMeanPrice": 27.48864,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -9964,14 +9964,14 @@
   }
  },
  "INVH": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 576154556,
    "totalDebt": 8806403072,
    "totalCash": 138790000,
    "ebitda": 1485821952,
    "freeCashflow": 1162354816,
-   "trailingPE": 24.342106,
+   "trailingPE": 23.929825,
    "targetMeanPrice": 32.45652,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -9987,14 +9987,14 @@
   }
  },
  "IEX": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 73452801,
    "totalDebt": 1778700032,
    "totalCash": 602099968,
    "ebitda": 995400000,
    "freeCashflow": 584337472,
-   "trailingPE": 31.959723,
+   "trailingPE": 31.823612,
    "targetMeanPrice": 261.86667,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -10010,14 +10010,14 @@
   }
  },
  "MAS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 192769103,
    "totalDebt": 3484999936,
    "totalCash": 610000000,
    "ebitda": 1450000000,
    "freeCashflow": 815625024,
-   "trailingPE": 16.739695,
+   "trailingPE": 16.557484,
    "targetMeanPrice": 83.0,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -10033,14 +10033,14 @@
   }
  },
  "AVY": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 75511437,
    "totalDebt": 3619899904,
    "totalCash": 318500000,
    "ebitda": 1499100032,
    "freeCashflow": 972825024,
-   "trailingPE": 18.785715,
+   "trailingPE": 18.946972,
    "targetMeanPrice": 202.8,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -10056,14 +10056,14 @@
   }
  },
  "CF": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 146284911,
    "totalDebt": 3656000000,
    "totalCash": 2820000000,
    "ebitda": 3960000000,
    "freeCashflow": 1589750016,
-   "trailingPE": 7.7284904,
+   "trailingPE": 7.760931,
    "targetMeanPrice": 130.586,
    "sector": "Basic Materials",
    "financialCurrency": "USD",
@@ -10079,14 +10079,14 @@
   }
  },
  "CLX": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 121147396,
    "totalDebt": 5593999872,
    "totalCash": 184000000,
    "ebitda": 1296999936,
    "freeCashflow": 207124992,
-   "trailingPE": 18.65108,
+   "trailingPE": 18.478416,
    "targetMeanPrice": 107.5,
    "sector": "Consumer Defensive",
    "financialCurrency": "USD",
@@ -10102,14 +10102,14 @@
   }
  },
  "BEN": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 512500000,
    "totalDebt": 3830799872,
    "totalCash": 3227800064,
    "ebitda": 1873200000,
    "freeCashflow": -3664987392,
-   "trailingPE": 15.857867,
+   "trailingPE": 15.619289,
    "targetMeanPrice": 37.21429,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -10125,14 +10125,14 @@
   }
  },
  "UHS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 50403612,
    "totalDebt": 6176318976,
    "totalCash": 168748992,
    "ebitda": 2652158976,
    "freeCashflow": 745047616,
-   "trailingPE": 8.067685,
+   "trailingPE": 8.057367,
    "targetMeanPrice": 196.17647,
    "sector": "Healthcare",
    "financialCurrency": "USD",
@@ -10148,14 +10148,14 @@
   }
  },
  "REG": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 183125078,
    "totalDebt": 5126384128,
    "totalCash": 144082000,
    "ebitda": 1093933056,
    "freeCashflow": 751929472,
-   "trailingPE": 26.146954,
+   "trailingPE": 26.046595,
    "targetMeanPrice": 84.16667,
    "sector": "Real Estate",
    "financialCurrency": "USD",
@@ -10171,14 +10171,14 @@
   }
  },
  "ERIE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 46189068,
    "totalDebt": 54307000,
    "totalCash": 383836992,
    "ebitda": 834124992,
    "freeCashflow": 509237888,
-   "trailingPE": 22.782925,
+   "trailingPE": 22.967302,
    "targetMeanPrice": null,
    "sector": "Financial Services",
    "financialCurrency": "USD",
@@ -10194,14 +10194,14 @@
   }
  },
  "SWK": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 148696226,
    "totalDebt": 5150099968,
    "totalCash": 741200000,
    "ebitda": 1640800000,
    "freeCashflow": 1942300032,
-   "trailingPE": 18.157707,
+   "trailingPE": 17.806452,
    "targetMeanPrice": 115.72727,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -10217,14 +10217,14 @@
   }
  },
  "HAS": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 139862589,
    "totalDebt": 3849900032,
    "totalCash": 1426899968,
    "ebitda": 1548400000,
    "freeCashflow": 804499968,
-   "trailingPE": 16.013412,
+   "trailingPE": 15.484352,
    "targetMeanPrice": 128.33333,
    "sector": "Consumer Cyclical",
    "financialCurrency": "USD",
@@ -10240,15 +10240,15 @@
   }
  },
  "HST": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 685156063,
    "totalDebt": 5645000192,
    "totalCash": 1492000000,
    "ebitda": 1714000000,
    "freeCashflow": 1364499968,
-   "trailingPE": 17.676472,
-   "targetMeanPrice": 27.0875,
+   "trailingPE": 17.772058,
+   "targetMeanPrice": 27.0755,
    "sector": "Real Estate",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -10263,14 +10263,14 @@
   }
  },
  "ALLE": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 84321432,
    "totalDebt": 2224399872,
    "totalCash": 388100000,
    "ebitda": 1099000064,
    "freeCashflow": 580987520,
-   "trailingPE": 22.785894,
+   "trailingPE": 22.689054,
    "targetMeanPrice": 200.18182,
    "sector": "Industrials",
    "financialCurrency": "USD",
@@ -10286,15 +10286,15 @@
   }
  },
  "EG": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 37042996,
    "totalDebt": 3590000128,
    "totalCash": 4041999872,
    "ebitda": null,
    "freeCashflow": 1621874944,
-   "trailingPE": 8.29489,
-   "targetMeanPrice": 440.6875,
+   "trailingPE": 8.51074,
+   "targetMeanPrice": 443.1875,
    "sector": "Financial Services",
    "financialCurrency": "USD",
    "currency": "USD",
@@ -10309,14 +10309,14 @@
   }
  },
  "BF-B": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 290383416,
    "totalDebt": 2576999936,
    "totalCash": 475000000,
    "ebitda": 1188000000,
    "freeCashflow": 786249984,
-   "trailingPE": 17.532053,
+   "trailingPE": 17.294872,
    "targetMeanPrice": 28.96471,
    "sector": "Consumer Defensive",
    "financialCurrency": "USD",
@@ -10332,14 +10332,14 @@
   }
  },
  "BNY": {
-  "date": "2026-12-24T10:35:22.967825+00:00",
+  "date": "2026-12-31T11:11:40.373896+00:00",
   "data": {
    "sharesOutstanding": 672898490,
    "totalDebt": 92499001344,
    "totalCash": 195754999808,
    "ebitda": null,
    "freeCashflow": null,
-   "trailingPE": 15.576627,
+   "trailingPE": 15.532669,
    "targetMeanPrice": 164.1,
    "sector": "Financial Services",
    "financialCurrency": "USD",
